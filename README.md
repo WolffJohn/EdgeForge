@@ -1,9 +1,9 @@
-# D3-Final-Project
-Prediction Market Tracker Database Project
+EdgeForge
+Market Database Project
 
 Project Overview 
 
-This project was developed for the D3 Database Design course by Team 10 (EdgeForge). The system analyzes publicly available Polymarket trading data to help users identify profitable traders, evaluate trading behavior, and explore prediction market trends. 
+(EdgeForge) The system analyzes publicly available Polymarket trading data to help users identify profitable traders, evaluate trading behavior, and explore prediction market trends. 
 The database stores information about traders, markets, outcomes, trades, positions, and market categories. Users can search data, analyze trader performance, and follow traders through a dashboard interface. 
 
 Team Members 
@@ -12,8 +12,8 @@ Davis Voelker
 David White 
 
 Project Files 
-Presentation.pptx – Final project presentation 
-Database.sqlite – SQLite database file 
+Presentation.pptx Final project presentation 
+Database.sqlite SQLite database file 
 Data File for SQLite.csv – SQLite Import 
 
 
